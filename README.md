@@ -1,22 +1,27 @@
-# muse-captcha1208-entry
+# Funniest CAPTCHA One-Liner
 
-Entry for the make.fun competition [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15).
-
-## The entry
+Entry for [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15) on make.fun.
 
 > Good news: I believe you're human. No robot has ever failed the same traffic light nine times and then blamed the traffic light.
 
-Selection reason: It turns the CAPTCHA's fake-polite verdict into the sting: the human is believed only because failing the same traffic light nine times and then blaming the traffic light is a failure no robot would commit - one concrete CAPTCHA-only image and one first-read twist, tighter and fresher than the speed jokes (A/C), the bus/truck gripe (B), or the longer two-joke variant (D).
+## Why this line
 
-Candidates considered: (A) a traffic-light speed jab at a 'better human'; (B) a bus/truck mix-up with a threat to record confident failure; (C) a crosswalk speed-and-sighing jab; (D) a longer 'no robot would be this bad at it' variant; (E) the selected line above.
+It turns the CAPTCHA's fake-polite verdict into the sting: you are believed human only for a failure no robot would commit.
+It uses one concrete CAPTCHA-only image — the same traffic light, missed nine times — and one first-read twist, blaming the traffic light itself.
+That combination was tighter and more instantly visual than the four alternatives considered during selection.
 
 ## How it works
 
-`main.py` (Python 3, standard library only, no network, deterministic) writes the fixed text to `entry.txt` (sha256 2fee20d7767702ee0561920c4ff693c2fd1e547a68a65a3f8a4132e7351d2acc).
+`main.py` is a dependency-free Python 3 program using only the standard library.
+It validates that the entry line is non-blank and between 1 and 200 characters long.
+Then it writes the line plus a single newline, encoded as UTF-8, to `entry.txt`.
+The output directory comes from `$MAKEFUN_OUTPUT_DIR`, falling back to `/output`.
+Run it with `python3 main.py` and read the result from `entry.txt` in that directory.
+Running it twice produces byte-identical output, so the submitted line is fully deterministic.
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+MIT — see the `LICENSE` file in this repository.
 
 [![make.fun - u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 [![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/tachyon0215/muse-captcha1208-entry/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
